@@ -39,3 +39,6 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# Built web demo (regenerate with expo export)
+web-demo/
